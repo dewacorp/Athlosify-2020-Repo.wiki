@@ -10,6 +10,7 @@ This application has controllers for Web API for handling the Account, Activitie
 
 ### Challenges:
 * Converting the Xamarin Forms utilising a Prism Library
+* Replace the Xamarin Form Master Page with Tabbed Page 
 
 ### Version:
 * 2.0 (2020)
